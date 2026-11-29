@@ -41,6 +41,7 @@
             cursor: url('paper_airplane.png') 16 16, auto !important;
             -webkit-font-smoothing: antialiased;
         }
+        html, body { overflow-x: hidden; }
 
         a, button, .logo-box, .project-card, .social-link, .skill-card, nav a {
             cursor: url('paper_airplane.png') 16 16, pointer !important;
@@ -268,6 +269,88 @@
             .journey-heading { font-size: 3.5rem !important; margin-bottom: 2rem !important; }
             .timeline-year { font-size: 3.5rem !important; }
             .footer-email { font-size: 2rem !important; }
+        }
+
+        /* Intermediate/split-desktop sizing */
+        @media (min-width: 768px) and (max-width: 1023px) {
+            nav > div > div.hidden.md\:flex { display: none !important; }
+            .hamburger { display: flex; }
+
+            header {
+                height: auto !important;
+                min-height: 100svh;
+                padding: 110px 24px 88px !important;
+            }
+            #heroGrid {
+                grid-template-columns: minmax(0, 1.15fr) minmax(220px, 0.85fr) !important;
+                grid-template-rows: auto auto;
+                gap: 32px 28px !important;
+                align-items: center !important;
+            }
+            #heroText {
+                grid-column: 1;
+                grid-row: 1;
+                min-width: 0;
+            }
+            #heroText h1 {
+                font-size: clamp(5.25rem, 12vw, 8rem) !important;
+            }
+            .hero-photo {
+                grid-column: 2;
+                grid-row: 1;
+            }
+            .hero-photo > div {
+                max-width: 300px !important;
+            }
+            .hero-credentials {
+                grid-column: 1 / -1;
+                grid-row: 2;
+                margin-top: 8px;
+            }
+            .hero-credentials .grid {
+                grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+                max-width: 720px;
+                gap: 10px !important;
+            }
+            .hero-credentials .logo-box {
+                max-height: 92px;
+            }
+            header > div.absolute.bottom-12 {
+                bottom: 32px !important;
+                left: 24px !important;
+            }
+
+            #projects,
+            #journey,
+            #skills,
+            #ask-ai,
+            footer {
+                padding-top: 80px !important;
+                padding-bottom: 80px !important;
+                padding-left: 24px !important;
+                padding-right: 24px !important;
+            }
+            #projects .project-card {
+                min-height: 440px;
+            }
+            #projects .project-card > div.p-12,
+            #projects .project-card > div:last-child {
+                padding: 32px;
+            }
+            #projects .project-card h3 {
+                font-size: clamp(3.25rem, 8vw, 5.5rem) !important;
+            }
+            .section-heading,
+            .journey-heading {
+                font-size: clamp(3.75rem, 10vw, 6.5rem) !important;
+            }
+            .timeline-year {
+                font-size: clamp(3.75rem, 9vw, 6rem) !important;
+            }
+            .skill-card {
+                width: 108px;
+                height: 108px;
+            }
         }
 
         /* Journey collapse */
