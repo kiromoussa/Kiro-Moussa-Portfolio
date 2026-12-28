@@ -55,6 +55,14 @@ Graph-native academic citation explorer built at HackMIT 2025. AI extracts conce
 ### FirstPass
 AI-native building-code compliance tool for architects, with Excalidraw integration for plan submission and automated code checking.
 
+### Mayfair
+Contract build for a property-operations client. A demo dashboard with live sensor feeds, leak and CO/smoke-alarm monitoring, and risk scoring across a 200+ property portfolio, built for insurers, banks, and underwriting partners.
+*Type: PropTech, Fixed-Fee Contract.*
+
+### ReyVend
+Machine Learning Contractor engagement rebuilding the in-house product-recognition computer vision pipeline for ReyVend's smart coolers, roughly doubling recognition accuracy over the prior third-party vendor system. Delivered under a fixed-price Phase 1 agreement covering 2,000+ SKU onboarding, multi-camera capture, and fleet-scale load testing.
+*Type: Computer Vision, ML Contract.*
+
 ---
 
 ## Journey
