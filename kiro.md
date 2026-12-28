@@ -48,10 +48,6 @@ Prediction-market trading engine. Five independent signal sources across Kalshi 
 Personalized nutrition tracking, as easy as Apple Pay. Real-time dining-hall menus ranked against your goals. Reached ~100 active student users at MIT and supported menus for 10+ colleges by May 2026.
 *Type: AI-native campus dining. Stack: React, Supabase.*
 
-### RefGraph — https://plume.hackmit.org/gallery?search=refgraph&hackathon_id=hack-2025&page=1
-Graph-native academic citation explorer built at HackMIT 2025. AI extracts concepts, maps citation networks, and surfaces hidden connections between papers.
-*Stack: Python, HTML, CSS, PyTorch.*
-
 ### FirstPass
 AI-native building-code compliance tool for architects, with Excalidraw integration for plan submission and automated code checking.
 
@@ -60,7 +56,7 @@ Contract build for a property-operations client. A demo dashboard with live sens
 *Type: PropTech, Fixed-Fee Contract.*
 
 ### ReyVend
-Machine Learning Contractor engagement rebuilding the in-house product-recognition computer vision pipeline for ReyVend's smart coolers, roughly doubling recognition accuracy over the prior third-party vendor system. Delivered under a fixed-price Phase 1 agreement covering 2,000+ SKU onboarding, multi-camera capture, and fleet-scale load testing.
+Machine Learning Contractor engagement rebuilding the in-house product-recognition computer vision pipeline for ReyVend's smart coolers, roughly doubling recognition accuracy over the prior third-party vendor system.
 *Type: Computer Vision, ML Contract.*
 
 ---
