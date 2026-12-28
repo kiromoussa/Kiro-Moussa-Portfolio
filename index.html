@@ -6,6 +6,17 @@
     <title>Kiro Moussa | kiro.city</title>
     <meta name="description" content="Kiro Moussa: student, founder, and designer at MIT (CS, Economics & Data Science). Builds AI-native products across GovTech, FinTech, and developer tools.">
     <link rel="alternate" type="text/markdown" href="/kiro.md" title="Kiro Moussa (Markdown)">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="canonical" href="https://kiro.city/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kiro.city/">
+    <meta property="og:title" content="Kiro Moussa | kiro.city">
+    <meta property="og:description" content="Student, founder, and designer at MIT (CS, Economics & Data Science). Builds AI-native products across GovTech, FinTech, and developer tools.">
+    <meta property="og:image" content="https://kiro.city/uploads/kiro-headshot.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Kiro Moussa | kiro.city">
+    <meta name="twitter:description" content="Student, founder, and designer at MIT (CS, Economics & Data Science). Builds AI-native products across GovTech, FinTech, and developer tools.">
+    <meta name="twitter:image" content="https://kiro.city/uploads/kiro-headshot.jpg">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -25,7 +36,7 @@
       ]
     }
     </script>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/tailwind.css">
     <script src="https://unpkg.com/lenis@1.1.9/dist/lenis.min.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -53,6 +64,11 @@
         }
 
         .gold-text { color: var(--gold); }
+
+        a:focus-visible, button:focus-visible, [tabindex]:focus-visible {
+            outline: 2px solid var(--gold);
+            outline-offset: 3px;
+        }
 
         html, body {
             background-color: var(--bg);
@@ -444,13 +460,13 @@
 
             <div class="hero-photo lg:col-span-4 flex justify-center">
                 <div class="relative w-full max-w-[450px] aspect-[4/5] overflow-hidden border border-white/10 shadow-[0_20px_100px_rgba(0,0,0,0.8)]">
-                    <img src="uploads/kiro-headshot.jpg" alt="Kiro Moussa" class="w-full h-full object-cover object-top">
+                    <img src="uploads/kiro-headshot.jpg" alt="Kiro Moussa" class="w-full h-full object-cover object-top" width="800" height="800" decoding="async">
                 </div>
             </div>
 
             <div class="hero-credentials lg:col-span-3">
                 <div class="space-y-6">
-                    <p class="mono text-[9px] font-bold text-gray-300 tracking-[0.15em] uppercase">CREDENTIALS</p>
+                    <p class="mono text-[9px] font-bold text-gray-300 tracking-[0.15em] uppercase">BACKGROUND</p>
                     <div class="grid grid-cols-2 gap-3">
                         <div class="logo-box" title="MIT">
                             <img src="uploads/MIT_logo_2003-2023.svg.png" alt="MIT" class="hover-color">
@@ -620,7 +636,15 @@
                                 <p class="mono text-[9px] font-black tracking-[0.15em] uppercase text-white/30">STARTUPS BUILT</p>
                                 <p class="text-gray-300 leading-relaxed"><span class="text-white font-semibold">Plateform</span>: Built and launched an AI-native campus dining operations platform; reached ~100 active student users at MIT and supported menus for 10+ colleges by May 2026.</p>
                                 <p class="text-gray-300 leading-relaxed"><span class="text-white font-semibold">FirstPass</span>: Designed and built an AI-native building code compliance tool for architects, with Excalidraw integration for plan submission and automated code checking.</p>
-                                <p class="text-gray-300 leading-relaxed"><span class="text-white font-semibold">SPECTR</span>: Founded and began building a fraud detection and payment management platform targeting city governments and public fund compliance.</p>
+                                <p class="text-gray-300 leading-relaxed"><span class="text-white font-semibold">SPECTR</span>: Founded a pre-payment fraud detection platform for state and local government payments; trained an XGBoost model (ROC-AUC 0.9946) and ran a pilot with the City of Hemet.</p>
+                                <p class="text-gray-300 leading-relaxed"><span class="text-white font-semibold">LocAI</span>: Founded a sovereign AI infrastructure platform deploying open-weight LLMs inside a customer's own perimeter, with a Python/FastAPI control plane and an agentic firewall defending against prompt injection.</p>
+                                <p class="text-gray-300 leading-relaxed"><span class="text-white font-semibold">BREESTRT (Bree)</span>: Cofounded and served as CTO, building a vision-based cashierless checkout and theft-detection system; landed signed pilot LOIs with a 10-location gas station chain and a hotel/retail operator.</p>
+                            </div>
+                            <div class="space-y-5 border-t border-white/10 pt-8">
+                                <p class="mono text-[9px] font-black tracking-[0.15em] uppercase text-white/30">CONTRACT WORK</p>
+                                <p class="text-gray-300 leading-relaxed"><span class="text-white font-semibold">ReyVend</span>: Machine Learning Contractor rebuilding the product-recognition computer vision pipeline for ReyVend's smart coolers, roughly doubling recognition accuracy over the prior vendor system.</p>
+                                <p class="text-gray-300 leading-relaxed"><span class="text-white font-semibold">PaigeKares</span>: Contract engineer building the Flutter (iOS/Android) MVP from scratch for a platform connecting families with college-student babysitters.</p>
+                                <p class="text-gray-300 leading-relaxed"><span class="text-white font-semibold">Mayfair Real Estate</span>: Designed and built a fixed-fee demo dashboard covering a 200+ property portfolio with maintenance and risk-monitoring views for insurers and underwriters.</p>
                             </div>
                         </div>
                     </div>
@@ -637,7 +661,7 @@
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
                 <div class="project-card flex flex-col min-h-[500px] overflow-hidden">
                     <div class="relative h-64 overflow-hidden bg-black">
-                        <img src="uploads/ear-company-screenshot.png" alt="The Ear Company" class="w-full h-full object-cover object-top">
+                        <img src="uploads/ear-company-screenshot.jpg" alt="The Ear Company" class="w-full h-full object-cover object-top" loading="lazy" decoding="async">
                         <div class="absolute inset-0" style="background: linear-gradient(to bottom, transparent 40%, rgba(15,15,15,0.95) 100%);"></div>
                     </div>
                     <div class="p-12 flex flex-col flex-1">
@@ -659,7 +683,7 @@
 
                 <div class="project-card flex flex-col min-h-[500px] overflow-hidden">
                     <div class="relative h-64 overflow-hidden">
-                        <img src="uploads/nystagmus-screenshot.png" alt="Nystagmus Vision" class="w-full h-full object-cover object-center">
+                        <img src="uploads/nystagmus-screenshot.png" alt="Nystagmus Vision" class="w-full h-full object-cover object-center" loading="lazy" decoding="async">
                         <div class="absolute inset-0" style="background: linear-gradient(to bottom, transparent 40%, rgba(15,15,15,0.95) 100%);"></div>
                     </div>
                     <div class="p-12 flex flex-col flex-1">
@@ -683,7 +707,7 @@
 
                 <div class="project-card flex flex-col min-h-[500px] overflow-hidden">
                     <div class="relative h-64 overflow-hidden bg-black">
-                        <img src="uploads/atlas-screenshot.png" alt="Atlas" class="w-full h-full object-cover object-top">
+                        <img src="uploads/atlas-screenshot.jpg" alt="Atlas" class="w-full h-full object-cover object-top" loading="lazy" decoding="async">
                         <div class="absolute inset-0" style="background: linear-gradient(to bottom, transparent 40%, rgba(15,15,15,0.95) 100%);"></div>
                     </div>
                     <div class="p-12 flex flex-col flex-1">
@@ -705,7 +729,7 @@
 
                 <div class="project-card flex flex-col min-h-[500px] overflow-hidden">
                     <div class="relative h-64 overflow-hidden bg-black">
-                        <img src="uploads/easymd-screenshot.png" alt="easymd" class="w-full h-full object-cover object-left-top">
+                        <img src="uploads/easymd-screenshot.jpg" alt="easymd" class="w-full h-full object-cover object-left-top" loading="lazy" decoding="async">
                         <div class="absolute inset-0" style="background: linear-gradient(to bottom, transparent 40%, rgba(15,15,15,0.95) 100%);"></div>
                     </div>
                     <div class="p-12 flex flex-col flex-1">
@@ -727,7 +751,7 @@
 
                 <div id="spectr-card" class="project-card flex flex-col min-h-[500px] overflow-hidden">
                     <div class="relative h-64 overflow-hidden">
-                        <img src="uploads/spectr-screenshot.png" alt="SPECTR" class="w-full h-full object-cover object-top">
+                        <img src="uploads/spectr-screenshot.jpg" alt="SPECTR" class="w-full h-full object-cover object-top" loading="lazy" decoding="async">
                         <div class="absolute inset-0" style="background: linear-gradient(to bottom, transparent 40%, rgba(15,15,15,0.95) 100%);"></div>
                     </div>
                     <div class="p-12 flex flex-col flex-1">
@@ -749,7 +773,7 @@
 
                 <div class="project-card flex flex-col min-h-[500px] overflow-hidden">
                     <div class="relative h-64 overflow-hidden bg-[#0a0f0a]">
-                        <img src="uploads/signalvector-screenshot.png" alt="SignalVector" class="w-full h-full object-cover" style="object-position: left top;">
+                        <img src="uploads/signalvector-screenshot.jpg" alt="SignalVector" class="w-full h-full object-cover" style="object-position: left top;" loading="lazy" decoding="async">
                         <div class="absolute inset-0" style="background: linear-gradient(to bottom, transparent 40%, rgba(15,15,15,0.95) 100%);"></div>
                     </div>
                     <div class="p-12 flex flex-col flex-1">
@@ -771,7 +795,7 @@
 
                 <div class="project-card flex flex-col min-h-[500px] overflow-hidden">
                     <div class="relative h-64 overflow-hidden">
-                        <img src="uploads/plateform-screenshot.png" alt="Plateform App" class="w-full h-full object-cover object-top">
+                        <img src="uploads/plateform-screenshot.jpg" alt="Plateform App" class="w-full h-full object-cover object-top" loading="lazy" decoding="async">
                         <div class="absolute inset-0" style="background: linear-gradient(to bottom, transparent 40%, rgba(15,15,15,0.95) 100%);"></div>
                     </div>
                     <div class="p-12 flex flex-col flex-1">
@@ -793,7 +817,7 @@
 
                 <div class="project-card flex flex-col min-h-[500px] overflow-hidden">
                     <div class="relative h-64 overflow-hidden">
-                        <img src="uploads/refgraph-screenshot.png" alt="RefGraph" class="w-full h-full object-cover object-center">
+                        <img src="uploads/refgraph-screenshot.jpg" alt="RefGraph" class="w-full h-full object-cover object-center" loading="lazy" decoding="async">
                         <div class="absolute inset-0" style="background: linear-gradient(to bottom, transparent 40%, rgba(15,15,15,0.95) 100%);"></div>
                     </div>
                     <div class="p-12 flex flex-col flex-1">
@@ -1012,20 +1036,6 @@
     </footer>
 
     <script>
-        // Toggle SPECTR project visibility, set to true to showcase it
-        const SHOW_SPECTR = true;
-        document.addEventListener('DOMContentLoaded', () => {
-            const spectrCard = document.getElementById('spectr-card');
-            if (spectrCard) spectrCard.style.display = SHOW_SPECTR ? '' : 'none';
-            // Renumber visible project node labels sequentially
-            let n = 1;
-            document.querySelectorAll('.project-node-label').forEach(el => {
-                const card = el.closest('.project-card, .project-card-wide');
-                if (card && card.style.display === 'none') return;
-                el.textContent = String(n++).padStart(2, '0');
-            });
-        });
-
         const isMobile = window.matchMedia('(hover: none) and (pointer: coarse)').matches;
 
         // Lenis smooth scroll, desktop only
