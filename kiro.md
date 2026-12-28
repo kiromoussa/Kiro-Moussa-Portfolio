@@ -24,9 +24,9 @@ He is a staff writer at *The Tech* (MIT's independent newspaper since 1881).
 
 ## Projects
 
-### The Ear Company — https://ear-company.vercel.app/
-AI hardware for bionic enhancement. Leo, the first system, is a pair of AI glasses that pulls one talker out of a crowded room for a cochlear-implant wearer and gives a Deaf signer a spoken voice back in it.
-*Type: AI Hardware, Accessibility.*
+### Nystagmus Vision — https://sites.google.com/view/nystagmuskiro/
+Computer-vision software counter-oscillating text to match eye movement, stabilizing reading for patients with nystagmus. Awarded 2x Silver at RCSEF.
+*Type: Research, Computer Vision. Stack: JavaScript.*
 
 ### Atlas — https://atlas-landing-theta.vercel.app/
 The first living archive of the Earth.
@@ -43,10 +43,6 @@ The payment-integrity platform that finds compliance failures before the money l
 ### SignalVector — https://signalvector.live
 Prediction-market trading engine. Five independent signal sources across Kalshi & Polymarket, Kelly-sized positions, ten risk checks per order.
 *Type: FinTech, Prediction Markets.*
-
-### Nystagmus Vision — https://sites.google.com/view/nystagmuskiro/
-Computer-vision software counter-oscillating text to match eye movement, stabilizing reading for patients with nystagmus. Awarded 2x Silver at RCSEF.
-*Type: Research, Computer Vision. Stack: JavaScript.*
 
 ### Plateform — https://plateform-two.vercel.app/
 Personalized nutrition tracking, as easy as Apple Pay. Real-time dining-hall menus ranked against your goals. Reached ~100 active student users at MIT and supported menus for 10+ colleges by May 2026.
@@ -73,14 +69,14 @@ AI-native building-code compliance tool for architects, with Excalidraw integrat
 **2024**
 - Won National Online Champions in Academic Decathlon.
 - Accepted to QuestBridge National College Match.
-- Applied to 40+ programs; selected for 13 fly-in programs across 9 states.
 
 **2025**
 - Enrolled at MIT (Computer Science, Data Science & Economics). Staff writer at *The Tech*.
 - Built RefGraph at HackMIT 2025.
 
 **2026**
-- Building The Ear Company, Atlas, easymd, Plateform, FirstPass, and SPECTR.
+- *Startups built:* Plateform, FirstPass, SPECTR, LocAI, and BREESTRT (Bree, cofounder/CTO).
+- *Contract work:* Machine Learning Contractor at ReyVend, founding engineer at PaigeKares, and a fixed-fee dashboard for Mayfair Real Estate.
 
 ---
 

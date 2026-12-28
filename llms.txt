@@ -10,12 +10,11 @@ Contact: kiro@mit.edu
 
 ## Projects
 
-- [The Ear Company](https://ear-company.vercel.app/): AI hardware for bionic enhancement. Leo, the first system, is a pair of AI glasses that pulls one talker out of a crowded room for a cochlear-implant wearer and gives a Deaf signer a spoken voice back in it. AI Hardware / Accessibility.
+- [Nystagmus Vision](https://sites.google.com/view/nystagmuskiro/): Computer-vision software that counter-oscillates on-screen text to match involuntary eye movement, stabilizing reading for patients with nystagmus. Awarded 2x Silver at RCSEF.
 - [Atlas](https://atlas-landing-theta.vercel.app/): The first living archive of the Earth. Archive / Earth.
 - [easymd](https://easymd.tech): "Google Docs for Markdown, with MCP built in." Real-time collaborative Markdown editing that connects to any AI in one line and auto-syncs every .md file in your repo. Developer tooling / Model Context Protocol (MCP).
 - [SPECTR](https://spectr.llc): Payment integrity and fraud-detection platform for city governments and public-fund compliance — finds compliance failures before money leaves and generates the reports agencies are legally required to file. Positioned against the $800B+ federal grant stack. GovTech. (Founder)
 - [SignalVector](https://signalvector.live): Prediction-market trading engine with five independent signal sources across Kalshi & Polymarket, Kelly-sized positions, and ten risk checks per order. FinTech.
-- [Nystagmus Vision](https://sites.google.com/view/nystagmuskiro/): Computer-vision software that counter-oscillates on-screen text to match involuntary eye movement, stabilizing reading for patients with nystagmus. Awarded 2x Silver at RCSEF.
 - [Plateform](https://plateform-two.vercel.app/): AI-native campus dining operations platform — personalized nutrition tracking as easy as Apple Pay, with real-time dining-hall menus ranked against your goals. Reached ~100 active MIT students and supported menus for 10+ colleges by May 2026. Built with React + Supabase.
 - [RefGraph](https://plume.hackmit.org/gallery?search=refgraph&hackathon_id=hack-2025&page=1): Graph-native academic citation explorer built at HackMIT 2025. AI extracts concepts, maps citation networks, and surfaces hidden connections between research papers. Built with Python, PyTorch.
 - FirstPass: AI-native building-code compliance tool for architects, with Excalidraw integration for plan submission and automated code checking.
@@ -24,9 +23,9 @@ Contact: kiro@mit.edu
 
 - Origins: Born in Egypt; moved to California at 7; bilingual in Arabic & English.
 - 2023 — Research: Built Nystagmus Vision (2x Silver, RCSEF). Led FTC Robotics Team 8472 as Captain, writing Java for autonomous routines scoring up to 150 pts. Volunteered 4–8 hrs/week at Loma Linda University Hospital; founded the school Coding Club.
-- 2024 — National Online Champions in Academic Decathlon. Accepted to QuestBridge National College Match. Applied to 40+ programs; selected for 13 fly-in programs across 9 states.
+- 2024 — National Online Champions in Academic Decathlon. Accepted to QuestBridge National College Match.
 - 2025 — Enrolled at MIT (Computer Science, Data Science & Economics). Staff writer at The Tech. Built RefGraph at HackMIT 2025.
-- 2026 — Building The Ear Company, Atlas, easymd, Plateform, FirstPass, and SPECTR.
+- 2026 — Startups built: Plateform, FirstPass, SPECTR, LocAI, and BREESTRT (Bree, cofounder/CTO). Contract work: Machine Learning Contractor at ReyVend, founding engineer at PaigeKares, and a fixed-fee dashboard for Mayfair Real Estate.
 
 ## Skills
 
