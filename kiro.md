@@ -44,10 +44,6 @@ The payment-integrity platform that finds compliance failures before the money l
 Prediction-market trading engine. Five independent signal sources across Kalshi & Polymarket, Kelly-sized positions, ten risk checks per order.
 *Type: FinTech, Prediction Markets.*
 
-### Plateform — https://plateform-two.vercel.app/
-Personalized nutrition tracking, as easy as Apple Pay. Real-time dining-hall menus ranked against your goals. Reached ~100 active student users at MIT and supported menus for 10+ colleges by May 2026.
-*Type: AI-native campus dining. Stack: React, Supabase.*
-
 ### FirstPass
 AI-native building-code compliance tool for architects, with Excalidraw integration for plan submission and automated code checking.
 
@@ -79,7 +75,7 @@ Machine Learning Contractor engagement rebuilding the in-house product-recogniti
 - Built RefGraph at HackMIT 2025.
 
 **2026**
-- *Startups built:* Plateform, FirstPass, SPECTR, LocAI, and BREESTRT (Bree, cofounder/CTO).
+- *Startups built:* FirstPass, SPECTR, LocAI, and BREESTRT (Bree, cofounder/CTO).
 - *Contract work:* Machine Learning Contractor at ReyVend, founding engineer at PaigeKares, and a fixed-fee dashboard for Mayfair Real Estate.
 
 ---
