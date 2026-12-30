@@ -28,24 +28,9 @@ He is a staff writer at *The Tech* (MIT's independent newspaper since 1881).
 Computer-vision software counter-oscillating text to match eye movement, stabilizing reading for patients with nystagmus. Awarded 2x Silver at RCSEF.
 *Type: Research, Computer Vision. Stack: JavaScript.*
 
-### Atlas — https://atlas-landing-theta.vercel.app/
-The first living archive of the Earth.
-*Type: Archive, Earth.*
-
-### easymd — https://easymd.tech
-Google Docs for Markdown, with MCP built in. Real-time collaborative editing that connects to any AI in one line, auto-syncing every `.md` in your repo.
-*Type: Developer Tools, Model Context Protocol (MCP).*
-
 ### SPECTR — https://spectr.llc
 The payment-integrity platform that finds compliance failures before the money leaves, and generates the compliance reports agencies are legally required to file. Targets city governments and public-fund compliance, positioned against the $800B+ federal grant stack.
 *Type: GovTech, Payment Integrity. Role: Founder.*
-
-### SignalVector — https://signalvector.live
-Prediction-market trading engine. Five independent signal sources across Kalshi & Polymarket, Kelly-sized positions, ten risk checks per order.
-*Type: FinTech, Prediction Markets.*
-
-### FirstPass
-AI-native building-code compliance tool for architects, with Excalidraw integration for plan submission and automated code checking.
 
 ### Mayfair
 Contract build for a property-operations client. A demo dashboard with live sensor feeds, leak and CO/smoke-alarm monitoring, and risk scoring across a 200+ property portfolio, built for insurers, banks, and underwriting partners.
@@ -54,6 +39,21 @@ Contract build for a property-operations client. A demo dashboard with live sens
 ### ReyVend
 Machine Learning Contractor engagement rebuilding the in-house product-recognition computer vision pipeline for ReyVend's smart coolers, roughly doubling recognition accuracy over the prior third-party vendor system.
 *Type: Computer Vision, ML Contract.*
+
+### easymd — https://easymd.tech
+Google Docs for Markdown, with MCP built in. Real-time collaborative editing that connects to any AI in one line, auto-syncing every `.md` in your repo.
+*Type: Developer Tools, Model Context Protocol (MCP).*
+
+### SignalVector — https://signalvector.live
+Prediction-market trading engine. Five independent signal sources across Kalshi & Polymarket, Kelly-sized positions, ten risk checks per order.
+*Type: FinTech, Prediction Markets.*
+
+### Atlas — https://atlas-landing-theta.vercel.app/
+The first living archive of the Earth.
+*Type: Archive, Earth.*
+
+### FirstPass
+AI-native building-code compliance tool for architects, with Excalidraw integration for plan submission and automated code checking.
 
 ---
 

@@ -11,12 +11,12 @@ Contact: kiro@mit.edu
 ## Projects
 
 - [Nystagmus Vision](https://sites.google.com/view/nystagmuskiro/): Computer-vision software that counter-oscillates on-screen text to match involuntary eye movement, stabilizing reading for patients with nystagmus. Awarded 2x Silver at RCSEF.
-- [Atlas](https://atlas-landing-theta.vercel.app/): The first living archive of the Earth. Archive / Earth.
-- [easymd](https://easymd.tech): "Google Docs for Markdown, with MCP built in." Real-time collaborative Markdown editing that connects to any AI in one line and auto-syncs every .md file in your repo. Developer tooling / Model Context Protocol (MCP).
 - [SPECTR](https://spectr.llc): Payment integrity and fraud-detection platform for city governments and public-fund compliance — finds compliance failures before money leaves and generates the reports agencies are legally required to file. Positioned against the $800B+ federal grant stack. GovTech. (Founder)
-- [SignalVector](https://signalvector.live): Prediction-market trading engine with five independent signal sources across Kalshi & Polymarket, Kelly-sized positions, and ten risk checks per order. FinTech.
 - Mayfair: Contract build for a property-operations client — a demo dashboard with live sensor feeds, leak and CO/smoke-alarm monitoring, and risk scoring across a 200+ property portfolio, built for insurers, banks, and underwriting partners. Fixed-fee contract. PropTech.
 - ReyVend: Machine Learning Contractor engagement rebuilding the in-house product-recognition computer vision pipeline for ReyVend's smart coolers, roughly doubling recognition accuracy over the prior third-party vendor system. Computer Vision / ML Contract.
+- [easymd](https://easymd.tech): "Google Docs for Markdown, with MCP built in." Real-time collaborative Markdown editing that connects to any AI in one line and auto-syncs every .md file in your repo. Developer tooling / Model Context Protocol (MCP).
+- [SignalVector](https://signalvector.live): Prediction-market trading engine with five independent signal sources across Kalshi & Polymarket, Kelly-sized positions, and ten risk checks per order. FinTech.
+- [Atlas](https://atlas-landing-theta.vercel.app/): The first living archive of the Earth. Archive / Earth.
 - FirstPass: AI-native building-code compliance tool for architects, with Excalidraw integration for plan submission and automated code checking.
 
 ## Background & timeline
